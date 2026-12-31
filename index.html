@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19161c">
+  <meta name="description" content="ATRIUM PC Service — диагностика, ремонт, обслуживание и сборка компьютеров.">
+  <title>ATRIUM PC Service — Ремонт и обслуживание ПК</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6m-9 0h9v9"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+<symbol id="diagnostic" viewBox="0 0 48 48"><rect x="4" y="7" width="40" height="28" rx="3"/><path d="M8 23h8l4-8 6 13 4-6h10M24 35v7m-11 0h22"/></symbol>
+<symbol id="repair" viewBox="0 0 48 48"><path d="M30 7a11 11 0 0 0-13 13L5 32a5.5 5.5 0 0 0 8 8l12-12a11 11 0 0 0 13-13l-7 7-7-7zM34 32l10 10M38 28l7 7"/></symbol>
+<symbol id="clean" viewBox="0 0 48 48"><rect x="5" y="5" width="38" height="38" rx="5"/><circle cx="24" cy="24" r="4"/><path d="M24 20C8 18 15 9 23 10c6 0 8 7 4 11m1 3c3-16 12-9 10-1-1 6-7 8-11 4m-3 1c16 3 9 12 1 11-6 0-8-7-4-11m-1-4c-3 16-12 9-10 1 1-6 7-8 11-4"/></symbol>
+<symbol id="build" viewBox="0 0 48 48"><path d="m24 5 20 11-20 11L4 16 24 5Zm-20 19 20 11 20-11M4 32l20 11 20-11"/></symbol>
+</svg>
+<header class="header"><div class="wrap header-inner">
+  <a class="brand" href="#main" aria-label="ATRIUM PC Service, главная"><img src="logo.svg" alt="" width="52" height="52"><span><strong>ATRIUM</strong><small>PC SERVICE</small></span></a>
+  <button class="menu-button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav" class="nav" aria-label="Основная навигация"><a href="#main" class="active">Главная</a><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#about">О мастере</a><a href="#contact">Контакты</a></nav>
+  <a class="button secondary header-cta" href="#contact">Связаться с мастером <svg class="arrow"><use href="#arrow"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="headline"><div class="pattern" aria-hidden="true"><img src="rabbit.svg" class="rabbit r1" alt=""><img src="rabbit.svg" class="rabbit r2" alt=""><img src="rabbit.svg" class="rabbit r3" alt=""><img src="rabbit.svg" class="rabbit r4" alt=""><img src="rabbit.svg" class="rabbit r5" alt=""></div>
+  <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> Ремонт и обслуживание ПК</p><h1 id="headline">Техника.<br><em>Под контролем.</em></h1><p class="lead">Диагностика, ремонт и сборка компьютеров.<br class="desktop-break"> Разберусь в проблеме и подберу решение.</p><div class="actions"><a href="#contact" class="button primary">Оставить заявку <svg class="arrow"><use href="#arrow"/></svg></a><a href="#services" class="button secondary">Все услуги <svg class="arrow"><use href="#down"/></svg></a></div></div>
+  <figure class="frame"><div class="photo" role="img" aria-label="Рабочее место мастера: ремонт системного блока"><span class="photo-label">01 / ДИАГНОСТИКА</span></div><figcaption><span>ATRIUM / PC SERVICE</span><span>01 — WORKSHOP</span></figcaption></figure>
+</section>
+<div class="steps" aria-label="Как проходит ремонт"><div><b>01</b><span>Диагностика неисправности</span></div><div><b>02</b><span>Согласование стоимости</span></div><div><b>03</b><span>Ремонт и проверка</span></div></div>
+<section id="services" class="section"><div class="section-head"><div><p class="eyebrow">01 / Услуги</p><h2>Чем могу помочь</h2></div><p>От профилактики до полной сборки ПК</p></div>
+<div class="cards">
+<button class="service-card" data-service="Диагностика"><span class="number">01</span><svg class="service-icon"><use href="#diagnostic"/></svg><strong>Диагностика</strong><span>Поиск причины сбоев, перегрева и нестабильной работы.</span><svg class="card-arrow arrow"><use href="#arrow"/></svg></button>
+<button class="service-card" data-service="Ремонт ПК"><span class="number">02</span><svg class="service-icon"><use href="#repair"/></svg><strong>Ремонт ПК</strong><span>Устранение неисправностей и замена комплектующих.</span><svg class="card-arrow arrow"><use href="#arrow"/></svg></button>
+<button class="service-card" data-service="Чистка и уход"><span class="number">03</span><svg class="service-icon"><use href="#clean"/></svg><strong>Чистка и уход</strong><span>Удаление пыли, термопаста и обслуживание охлаждения.</span><svg class="card-arrow arrow"><use href="#arrow"/></svg></button>
+<button class="service-card" data-service="Сборка и апгрейд"><span class="number">04</span><svg class="service-icon"><use href="#build"/></svg><strong>Сборка и апгрейд</strong><span>Подбор деталей и сборка ПК под ваши задачи.</span><svg class="card-arrow arrow"><use href="#arrow"/></svg></button>
+</div></section>
+<section id="prices" class="section"><div class="section-head"><div><p class="eyebrow">02 / Стоимость</p><h2>Цены на услуги</h2></div><p>Цена зависит от сложности работ и деталей</p></div>
+<div class="price-list"><div><strong>Диагностика</strong><span>По согласованию</span><button class="text-btn" data-request="Диагностика">Уточнить <svg class="arrow"><use href="#arrow"/></svg></button></div><div><strong>Ремонт ПК</strong><span>После диагностики</span><button class="text-btn" data-request="Ремонт ПК">Уточнить <svg class="arrow"><use href="#arrow"/></svg></button></div><div><strong>Чистка и уход</strong><span>По согласованию</span><button class="text-btn" data-request="Чистка и уход">Уточнить <svg class="arrow"><use href="#arrow"/></svg></button></div><div><strong>Сборка и апгрейд</strong><span>По конфигурации</span><button class="text-btn" data-request="Сборка и апгрейд">Уточнить <svg class="arrow"><use href="#arrow"/></svg></button></div></div></section>
+<section id="about" class="section"><div class="section-head"><div><p class="eyebrow">03 / О мастере</p><h2>Подход к работе</h2></div></div>
+<div class="about-panel"><div><h3>Сначала разобраться.<br>Потом ремонтировать.</h3><p>Начинаем с симптомов и диагностики, определяем причину, обсуждаем варианты и стоимость. После ремонта проверяем работу компьютера.</p></div><div class="about-logo"><img src="logo.svg" alt="Логотип ATRIUM" loading="lazy" width="98" height="98"><span>ATRIUM <small>PC SERVICE</small></span></div></div></section>
+<section id="contact" class="section contact"><div class="section-head"><div><p class="eyebrow">04 / Контакты</p><h2>Расскажите о проблеме</h2></div></div><div class="contact-grid"><div class="contact-info"><h3>Начнём с вашей задачи</h3><p>Опишите, что произошло с компьютером, как проявляется неисправность и что уже пробовали. Так будет проще понять, какая помощь нужна.</p><p class="notice">Форма подготовит текст заявки для копирования. Данные не отправляются с сайта.</p></div><form id="request-form"><label>Какая услуга нужна<select name="service" id="service-select" required><option>Диагностика</option><option>Ремонт ПК</option><option>Чистка и уход</option><option>Сборка и апгрейд</option><option>Другое</option></select></label><label>Описание проблемы<textarea name="description" maxlength="1600" rows="4" required placeholder="Например: компьютер включается, но экран остаётся чёрным"></textarea></label><button class="button primary" type="submit">Подготовить заявку <svg class="arrow"><use href="#arrow"/></svg></button><div id="request-result" hidden><label>Текст заявки<textarea id="request-text" rows="5" readonly></textarea></label><button type="button" class="button secondary" id="copy-request">Скопировать текст</button><span id="copy-status" role="status"></span></div></form></div></section>
+</main>
+<footer class="wrap footer"><a class="footer-brand" href="#main">ATRIUM <small>PC SERVICE</small></a><a href="https://cookiiekomori.github.io/atrium-studio/">ATRIUM Studio <svg class="arrow"><use href="#arrow"/></svg></a></footer>
+<dialog id="service-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="close" type="button" aria-label="Закрыть">×</button><p class="eyebrow">ATRIUM / Услуги</p><h2 id="dialog-title"></h2><p id="dialog-text"></p><ul id="dialog-list"></ul><button class="button primary" id="dialog-request">Оставить заявку <svg class="arrow"><use href="#arrow"/></svg></button></div></dialog>
+</body></html>
